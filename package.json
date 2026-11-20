@@ -1,0 +1,15 @@
+{
+  "name": "bookhive",
+  "version": "1.0.0",
+  "private": true,
+  "description": "BookHive — Full-Stack MERN Reading, Writing & Community Platform",
+  "scripts": {
+    "dev:server": "npm --prefix server run dev",
+    "dev:client": "npm --prefix client run dev",
+    "build:client": "npm --prefix client run build",
+    "install:all": "npm --prefix server install && npm --prefix client install"
+  },
+  "keywords": ["bookhive", "mern", "reading", "publishing", "community"],
+  "author": "BookHive Team",
+  "license": "ISC"
+}
